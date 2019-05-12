@@ -2,7 +2,7 @@
 
   Although I added a time-penalty to the reward, its impossible for the AI to know if the current step was correct.
 
-  So ... atm. all it currently trains is to move randomly, and then when the AI stands and jumps near the exist, it goes to the right direction (but only if the next step would result in an reward).
+  So ... atm. all it currently trains is to move randomly, and then when the AI stands and jumps near the exit, it goes to the right direction (but only if the next step would result in an reward).
 
   There should be a prediction if the next step results to a reward.
 
