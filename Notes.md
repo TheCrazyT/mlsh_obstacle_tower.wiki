@@ -10,4 +10,8 @@
 
   But implementing it would be painful.
 
-  (and what happens if one prediction about the next step is invalid, would the whole prediction chain be invalid,too?)
+  And what happens if one prediction about the next step is invalid, would the whole prediction chain be invalid,too?
+
+  Maybe i should just add something about the prediction count and give reward based on the difference.
+
+  So if the difference is 0, then the reward is maximized.
